@@ -28,8 +28,11 @@ Les principaux de service peuvent utiliser les API Fabric
 Les principaux de service peuvent accéder aux API d’administrateur en lecture seule
 2.2 Créer un espace de travail
 Créez un nouvel espace de travail « FUAM » (nom peut être modifié), qui est soutenu par une capacité P ou F
+
 Télécharger le logo Workspace
+
 Ajouter le logo à l’espace de travail FUAM
+
 3. Importer et exécuter un bloc-notes
 Importez le bloc-notes Deploy_FUAM_Basic_Gen2.ipynb récemment téléchargé dans votre espace de travail FUAM
 <img width="2564" height="711" alt="image" src="https://github.com/user-attachments/assets/99b88a88-4aec-41c2-b27c-788d15fb93f8" />

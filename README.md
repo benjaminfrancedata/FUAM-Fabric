@@ -108,3 +108,6 @@ Cliquez sur Exécuter le calendrier >
 Configurez le planning 
 Félicitations !
 Votre solution FUAM Basic est prête à l’emploi.
+
+<img width="2564" height="711" alt="image" src="https://github.com/user-attachments/assets/a6b904a5-7e94-48bd-b4c6-2b2c117f0333" />
+

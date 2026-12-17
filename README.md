@@ -1,4 +1,4 @@
-Général
+**Général**
 Cette page décrit comment configurer FUAM Basic étape par étape via Notebook.
 
 Le déploiement de FUAM Basic peut être réalisé avec très peu d’efforts, puisque nous avons essayé d’automizer autant que possible. image

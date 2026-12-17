@@ -40,43 +40,33 @@ Importez le bloc-notes Deploy_FUAM_Basic_Gen2.ipynb récemment téléchargé dan
 Exécutez le bloc-notes
 <img width="2564" height="711" alt="image" src="https://github.com/user-attachments/assets/eeab8568-4f23-46f1-a93b-6fc8fa44b9b1" />
 
-4. Add credentials to connections
-Navigate under Settings to 'Manage connections and gateways' in Fabric
-Set the credentials of the connections with the recently created service principal information:
+4. Ajouter des identifiants aux connexions
+Naviguez sous Paramètres pour « Gérer les connexions et passerelles » dans Fabric
+Définissez les identifiants des connexions avec les informations du principal de service récemment créées :
 <img width="3511" height="1166" alt="image" src="https://github.com/user-attachments/assets/4d72e1a1-b28d-43a9-97da-9c81f9b7645c" />
 
-Info: These connections are used in FUAM pipelines to retrieve data from REST APIs. If the credentials are incorrect or the secret has expired, the pipeline will fail.
 
-5. Run orchestration Pipeline
-Info: The Load_Basic_Package_Sequentially_E2E is the main end-to-end orchestration pipeline of FUAM Basic. It contains/triggers all other sub-pipelines (FUAM modules), which are implemented in the solution. The sub-pipelines download all the required data via APIs and the referenced Notebooks will transform/write the data to the final FUAM_Lakehouse delta tables.
+5. Exécuter le pipeline d’orchestration
 
 Navigate to your FUAM Workspace
-Search for the item 'Load_Basic_Package_Sequentially_E2E'
-Open the Load_Basic_Package_Sequentially_E2E pipeline
-The Pipeline has different parameters, which are controlling the data load flow:
+Accédez à votre espace de travail FUAM
+Recherchez l’élément « Load_Basic_Package_Sequentially_E2E »
+Ouvrez le pipeline Load_Basic_Package_Sequentially_E2E
 <img width="2870" height="1935" alt="image" src="https://github.com/user-attachments/assets/30e13fb1-b55b-42ec-bd50-fb3692bb0fae" />
 
 Run the Pipeline once
 
-Error handling:
-Make sure that you are signed-in with a User, which has 'Fabric Administrator' rights on the tenant
-Make sure that the SP has granted access for the two tenant settings: 'Service Principals can use Fabric APIs' and 'Service Principals can access read-only admin APIs'
-Review the credentials of the connections
-Set the 'activity_days_in_scope' to 28, whenever the 'Load_Activities' pipeline got an error
-Or visit the Remarks to FUAM wiki page.
-
-6. Open FUAM Report
-6.1 Refresh semantic model
-Navigate to your FUAM Workspace
-Search for the item 'FUAM_Basic_PBI_Overview_SM'
-Click on 'Refresh' semantic model
+6. Ouvrir le rapport FUAM
+6.1 Actualiser le modèle sémantique
+Accédez à votre espace de travail FUAM
+Recherchez l’élément « FUAM_Basic_PBI_Overview_SM »
+Cliquez sur le modèle sémantique « Actualiser »
 
 6.2 Open PBI report
-Navigate to your FUAM Workspace
-Search for the item 'FUAM_Basic_Overview_Report'
-Open the FUAM_Basic_Overview_Report report
-Feel free to explore the report pages 
-Error handling: In case of errors like 'Visual can't be rendered', please visit the Remarks to FUAM wiki page.
+Accédez à votre espace de travail FUAM
+Recherchez l’élément « FUAM_Basic_Overview_Report »
+Ouvrir le rapport FUAM_Basic_Overview_Report
+N’hésitez pas à explorer les pages de rapports
 <img width="3699" height="1957" alt="image" src="https://github.com/user-attachments/assets/3a988c65-32c6-4a8a-9951-80433ec0f480" />
 
 

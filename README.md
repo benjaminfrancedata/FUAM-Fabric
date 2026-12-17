@@ -10,6 +10,7 @@ Possibilité de créer un espace de travail sur votre tenant
 Capacité Power BI ou Fabric
 Option d’administration activée « Les utilisateurs peuvent créer des éléments Fabric » pour l’administrateur de l’espace de travail FUAM
 Optionnel : Possibilité d’accéder à un Azure Key Vault sur votre locataire
+
 Processus de déploiement (Gen2)
 Les étapes suivantes doivent être effectuées :
 

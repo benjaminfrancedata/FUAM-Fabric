@@ -2,9 +2,9 @@
 
 Cette page décrit comment configurer FUAM Basic étape par étape via Notebook.
 
-Le déploiement de FUAM Basic peut être réalisé avec très peu d’efforts, puisque nous avons essayé d’automizer autant que possible. image
+Le déploiement de FUAM Basic peut être réalisé avec très peu d’efforts, puisque nous avons essayé d’automizer autant que possible.
 
-Prérequis
+**Prérequis**
 Un compte utilisateur avec des droits permanents d’entrée Fabric Administrator
 Possibilité de créer un principal de service sur votre locataire
 Possibilité de créer un espace de travail sur votre tenant
@@ -12,11 +12,11 @@ Capacité Power BI ou Fabric
 Option d’administration activée « Les utilisateurs peuvent créer des éléments Fabric » pour l’administrateur de l’espace de travail FUAM
 Optionnel : Possibilité d’accéder à un Azure Key Vault sur votre locataire
 
-Processus de déploiement (Gen2)
+**Processus de déploiement**
 Les étapes suivantes doivent être effectuées :
 
 1. Télécharger le bloc-notes
-Téléchargez localement le Deplo_FUAM_items.ipynb sur votre ordinateur.
+Téléchargez localement le **Deplo_FUAM_items.ipynb** sur votre ordinateur.
 
 3. Préparez votre environnement
 2.1 Créer et autoriser le principal de service

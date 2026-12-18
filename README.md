@@ -18,10 +18,20 @@ Les étapes suivantes doivent être effectuées :
 1. Télécharger le bloc-notes
 Téléchargez localement le **Deplo_FUAM_items.ipynb** sur votre ordinateur.
 
-3. Préparez votre environnement
-2.1 Créer et autoriser le principal de service
+2. Préparez votre environnement
+**2.1 Créer et autoriser le principal de service**
 Créez un nouveau principal de service avec un secret client dans l’ID Azure Entra, sans aucune autorisation d’API.
-Infos : Activer certaines des permissions de l’API Power BI peut provoquer des erreurs lors de l’exécution ultérieure des pipelines.
+Il faut que le principal de service aie des droit en lecture sur la souscription pour cela suivre les étapes suivantes:
+Créer un rôle custom
+<img width="1002" height="381" alt="image" src="https://github.com/user-attachments/assets/9b7cb608-ae86-4f0c-bb03-c5222478a971" />
+
+Ajouter la permission requise
+<img width="787" height="72" alt="image" src="https://github.com/user-attachments/assets/16354190-dde1-4b82-96cf-d37488a87292" />
+
+Assigné le rôle au principal de service
+<img width="1107" height="259" alt="image" src="https://github.com/user-attachments/assets/8adafa92-c612-40cb-912b-80332838a551" />
+
+
 
 Ajoutez le principal du service à un groupe activé pour les deux paramètres d’administration suivants :
 Les principaux de service peuvent utiliser les API Fabric

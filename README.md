@@ -30,6 +30,7 @@ Ajouter la permission requise
 
 <img width="787" height="72" alt="image" src="https://github.com/user-attachments/assets/16354190-dde1-4b82-96cf-d37488a87292" />
 
+
 Assigné le rôle au principal de service
 
 <img width="1107" height="259" alt="image" src="https://github.com/user-attachments/assets/8adafa92-c612-40cb-912b-80332838a551" />
